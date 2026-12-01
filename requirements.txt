@@ -1,0 +1,10 @@
+# Core (install when ready to develop; not installed yet)
+# torch / torchaudio: install the build matching your GPU from https://pytorch.org
+numpy
+scipy
+soundfile
+librosa
+pyyaml
+tqdm
+tensorboard
+pytest

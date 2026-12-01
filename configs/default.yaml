@@ -1,0 +1,26 @@
+# Placeholder config for a small multilingual TTS model (not final).
+languages: [en, hi, mr]
+audio:
+  sample_rate: 22050
+  n_fft: 1024
+  hop_length: 256
+  win_length: 1024
+  n_mels: 80
+  f_min: 0
+  f_max: 8000
+model:
+  name: small_tts        # acoustic model (text -> mel), to be defined
+  text_embed_dim: 256
+  lang_embed_dim: 16
+vocoder:
+  name: tbd              # e.g. HiFi-GAN; not downloaded yet
+training:
+  batch_size: 16
+  lr: 2.0e-4
+  epochs: 0              # training not started
+paths:
+  raw: data/raw
+  processed: data/processed
+  manifests: data/manifests
+  checkpoints: checkpoints
+  outputs: outputs

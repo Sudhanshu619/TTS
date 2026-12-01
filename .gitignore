@@ -1,0 +1,77 @@
+# ---------- Python / environments ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------- secrets / credentials (never commit) ----------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets*
+credentials*.json
+*token*.txt
+.huggingface/
+.netrc
+.claude/settings.local.json
+
+# ---------- model weights & downloaded caches (never commit) ----------
+# MMS models are downloaded at runtime into the Hugging Face cache (~/.cache/huggingface).
+.cache/
+hf_cache/
+huggingface/
+models--*/
+checkpoints/*
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+
+# ---------- generated audio / data ----------
+outputs/*
+*.wav
+*.mp3
+*.flac
+*.ogg
+data/raw/*
+data/processed/*
+data/manifests/*
+
+# ---------- logs / temp ----------
+logs/*
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp/
+temp/
+.gradio/
+flagged/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# keep empty folders
+!**/.gitkeep

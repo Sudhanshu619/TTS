@@ -1,0 +1,12 @@
+# Runtime dependencies for the MMS-TTS demo (app.py, scripts/smoke_test.py).
+# Tested with: Python 3.12, torch 2.15 (CPU), transformers 5.24, gradio 6.32, numpy 2.5, soundfile 0.14.
+#
+# CPU-only machine (smaller download) — install torch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# NVIDIA GPU — install the CUDA build of torch from https://pytorch.org first.
+torch>=2.2
+transformers>=4.40
+gradio>=6.0,<7      # app.py uses Gradio 6 APIs (launch(theme/css_paths), Audio(buttons=...))
+numpy
+soundfile
+# uroman  # only needed if a chosen MMS tokenizer has is_uroman=True (eng/hin/mar do not)
