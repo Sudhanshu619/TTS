@@ -27,7 +27,6 @@ credentials*.json
 *token*.txt
 .huggingface/
 .netrc
-.claude/settings.local.json
 
 # ---------- model weights & downloaded caches (never commit) ----------
 # MMS models are downloaded at runtime into the Hugging Face cache (~/.cache/huggingface).
